@@ -19,6 +19,7 @@ data:text/html, <html contenteditable <head ><title>Notepad</title></head></html
 - [Superhuman](https://superhuman.com/) - better emailing
 
 ## Content creation
+- [ToHD](https://tohd.video/) - free AI video upscaler in your browser
 
 - [Substack](https://substack.com/) - paid newsletters
 - [Unicode Emojis](http://unicode.org/emoji/charts/full-emoji-list.html) - list of emojis
